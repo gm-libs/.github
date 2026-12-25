@@ -22,7 +22,7 @@ Cut from a fresh default branch every time. Pull first, then branch.
 
 `<handle>` is your own GitHub handle, shortened if it is long: `geniusmonir` branches as `gm`, so `sarahchen` might branch as `sc` or `sarah`. Pick one form and keep using it, so the branch list stays sorted by person.
 
-`<type>` is one of `feat`, `fix`, `refactor`, `chore`, `docs` or `test`. `<kebab-title>` is three to five words in kebab-case. `gm/fix/retry-after-header` and `gm/docs/entry-point-table` are the shape.
+`<type>` is one of `feat`, `fix`, `refactor`, `chore`, `docs`, `test` or `ci`, the last for a change to the CI callers and workflows alone, such as moving a library to a new version of the shared CI. `<kebab-title>` is three to five words in kebab-case. `gm/fix/retry-after-header` and `gm/docs/entry-point-table` are the shape.
 
 **Never force push to a default branch, and never rewrite its history.** On your own branch, before review, rewrite freely. Once someone has reviewed it or built on it, stop. On the public repositories this is enforced by a ruleset that rejects the push outright. On the private ones GitHub's Free plan cannot enforce it, so it rests on you.
 
